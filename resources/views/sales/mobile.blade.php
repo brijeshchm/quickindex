@@ -25,8 +25,7 @@
 										@foreach($email as $email_v)
 									<option value="{{$email_v->email}}">{{$email_v->email}}</option>
 									@endforeach
-									@endif
- 	                                <option value="abhinandank096@gmail.com">abhinandank096@gmail.com</option>
+									@endif 	                                
 								</select>
                             </div>
 						</div>

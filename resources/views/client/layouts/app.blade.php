@@ -19,7 +19,11 @@
 <meta name="robots" content="index, follow">
 @endif
 <meta name="author" content="QuickDials">
-<meta property="og:type" content="Website">
+@if(View::hasSection('meta_ogType'))
+@yield('meta_ogType')
+@else
+<meta property="og:type" content="Website" />
+@endif
 <meta property="og:title" content="@yield('title', 'QuickDials')" />
 <meta property="og:description" content="@yield('description')" />
 <meta property="og:url" content="{{ url()->current() }}" />

@@ -22,8 +22,10 @@ $modifiedDate = \Carbon\Carbon::parse($modifiedDate)->toIso8601String();
     ];
 @endphp
 
-@section('schema')
- 
+@section('meta_ogType')
+<meta property="og:type" content="article" />
+@endsection
+@section('schema') 
 <meta property="article:published_time" content="{{ $publishedDate }}">
 <meta property="article:modified_time" content="{{ $modifiedDate }}">
 <script type="application/ld+json">
@@ -37,7 +39,6 @@ $modifiedDate = \Carbon\Carbon::parse($modifiedDate)->toIso8601String();
 ) !!}
 </script>
 @endsection
-
 @section('content')
 @include('client.components.banner-section')
 @php
